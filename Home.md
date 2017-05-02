@@ -1,1 +1,1 @@
-Welcome to the NOTE wiki!
+**えりりりんの手帳(ΦωΦ)**
